@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <title>运动维生素与矿物质总览表</title>
+  <style>
+    body {
+      font-family: "Helvetica Neue", sans-serif;
+      background: #f9f9f9;
+      padding: 2rem;
+      color: #333;
+      max-width: 1500px;
+      margin: auto;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+    table {
+      border-collapse: collapse;
+      font-size: 13px;
+      margin: 1rem auto;
+      max-width: 900px;
+      table-layout: auto;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 0.4rem 0.8rem;
+      text-align: center;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+    th {
+      background: #f0f0f0;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background: #fcfcfc;
+    }
+    .category-cell {
+      font-weight: bold;
+      background: #e0e0e0;
+      width: 90px;
+      white-space: normal;
+      word-break: break-word;
+    }
+
+    /* 摄入量等级颜色标识 */
+    .intake-high {
+      color: #2e7d32; /* 绿色，推荐高 */
+      font-weight: bold;
+    }
+    .intake-medium {
+      color: #ef6c00; /* 橙色，适量 */
+      font-weight: bold;
+    }
+    .intake-low {
+      color: #c62828; /* 红色，少量或需谨慎 */
+      font-weight: bold;
+    }
+
+    /* 功能/作用亮点颜色 */
+    .function-highlight {
+      color: #1976d2; /* 蓝色，突出功能 */
+      font-weight: 500;
+    }
+
+    /* 备注样式：现在居中且样式优化 */
+    .notes {
+      max-width: 800px;
+      margin: 2rem auto; /* 改为 margin: auto 居中 */
+      font-size: 12px;
+      color: #555;
+      line-height: 1.4;
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 1rem 1.2rem;
+      border-radius: 6px;
+      text-align: center; /* 整体居中 */
+    }
+
+    /* 参考文献样式 */
+    .references {
+      max-width: 900px;
+      margin: 2rem auto 3rem;
+      padding: 1.2rem;
+      line-height: 1.6;
+      font-size: 14px;
+      color: #444;
+    }
+    .references strong {
+      display: block;
+      margin-bottom: 0.8rem;
+      font-size: 1.15rem;
+      color: #222;
+      border-bottom: 2px solid #2e7d32;
+      padding-bottom: 0.3rem;
+    }
+    .references ol {
+      padding-left: 1.2rem;
+      margin: 0;
+    }
+    .references ol li {
+      margin-bottom: 0.7rem;
+      text-align: justify;
+      text-justify: distribute;
+    }
+
+    /* 每日营养摄入建议表格样式 */
+    table.nutrition-intake-table {
+      margin: 1rem auto;
+      max-width: 900px;
+      border-collapse: collapse;
+      font-size: 13px;
+      table-layout: auto;
+    }
+    table.nutrition-intake-table th,
+    table.nutrition-intake-table td {
+      border: 1px solid #ccc;
+      padding: 0.4rem 0.6rem;
+      text-align: center;
+      vertical-align: middle;
+    }
+    table.nutrition-intake-table th {
+      background: #f0f0f0;
+      font-weight: 600;
+      color: #2e7d32;
+    }
+    /* 让推荐食物列可以自动换行，因为加了含量信息 */
+    table.nutrition-intake-table td:nth-child(3) {
+      text-align: left;
+      white-space: normal;
+      word-break: break-word;
+      line-height: 1.3;
+    }
+	 .large-title {
+            font-size: 16px; /* 可以根据需要调整这个数值来改变字体大小 */
+            font-weight: bold;
+        }
+  </style>
+</head>
+<body>
+  <h1>运动维生素与矿物质总览表</h1>
+
+  <!-- 主表格：运动相关维生素与矿物质 -->
+  <table>
+    <thead>
+      <tr>
+        <th>分类</th>
+        <th>营养素</th>
+        <th>主要功能（运动相关）</th>
+        <th>推荐食物</th>
+        <th>每日建议摄入量</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- 维生素类 -->
+      <tr>
+        <td class="category-cell" rowspan="4">维生素</td>
+        <td>维生素B1（硫胺素）</td>
+        <td class="function-highlight">帮助能量代谢，支持碳水转化为运动所需能量，预防疲劳</td>
+        <td>全谷类、猪肉、豆类、坚果</td>
+        <td>1.1–1.2 mg</td>
+      </tr>
+      <tr>
+        <td>维生素B2（核黄素）</td>
+        <td class="function-highlight">参与能量产生与氧化还原反应，有助于运动耐力</td>
+        <td>乳制品、蛋类、绿叶蔬菜、杏仁</td>
+        <td>1.1–1.3 mg</td>
+      </tr>
+      <tr>
+        <td>维生素B12</td>
+        <td class="function-highlight">维持红细胞健康与神经功能，支持高强度训练恢复</td>
+        <td>动物肝脏、鱼类、蛋类、乳制品</td>
+        <td>2.4 μg</td>
+      </tr>
+      <tr>
+        <td>维生素C</td>
+        <td class="function-highlight">抗氧化，减少运动氧化应激，促进免疫与组织修复</td>
+        <td>柑橘类、奇异果、西兰花、辣椒</td>
+        <td>75–90 mg</td>
+      </tr>
+
+      <!-- 矿物质类 -->
+      <tr>
+        <td class="category-cell" rowspan="6">矿物质</td>
+        <td>铁</td>
+        <td class="function-highlight">构成血红蛋白，运输氧气至肌肉，缺铁易疲劳、乏力</td>
+        <td>红肉、菠菜、豆类、动物肝脏</td>
+        <td>女性18mg/男性8mg</td>
+      </tr>
+      <tr>
+        <td>镁</td>
+        <td class="function-highlight">参与肌肉收缩与放松，防止抽筋，支持能量代谢</td>
+        <td>坚果、全谷类、菠菜、黑巧克力</td>
+        <td>310–420 mg</td>
+      </tr>
+      <tr>
+        <td>钙</td>
+        <td class="function-highlight">维持骨骼强度，支持肌肉功能与神经信号传导</td>
+        <td>乳制品、豆腐、芝麻、绿叶菜</td>
+        <td>800–1000 mg</td>
+      </tr>
+      <tr>
+        <td>钾</td>
+        <td class="function-highlight">维持体液平衡，防止运动中抽筋与电解质失衡</td>
+        <td>香蕉、牛油果、菠菜、甜菜</td>
+        <td>2500–3500 mg</td>
+      </tr>
+      <tr>
+        <td>锌</td>
+        <td class="function-highlight">支持免疫系统与蛋白质合成，有助于肌肉修复</td>
+        <td>牡蛎、牛肉、南瓜籽、全谷类</td>
+        <td>8–11 mg</td>
+      </tr>
+      <tr>
+        <td>硒</td>
+        <td class="function-highlight">抗氧化保护细胞，减少运动引起的氧化损伤</td>
+        <td>巴西坚果、鱼类、鸡蛋、全谷类</td>
+        <td>55 μg</td>
+      </tr>
+
+      <!-- 其它重要营养 -->
+      <tr>
+        <td class="category-cell" rowspan="2">其他</td>
+        <td>肌酸（虽非维生素/矿物质，但对运动表现极其重要）</td>
+        <td class="function-highlight">提升短时间高强度运动能力，促进肌肉爆发力与恢复</td>
+        <td>红肉、鱼类；也可通过补剂摄取</td>
+        <td>建议通过饮食或补剂按需补充</td>
+      </tr>
+      <tr>
+        <td>钠（电解质）</td>
+        <td class="function-highlight">维持体液平衡与神经传导，运动大量出汗时需适量补充</td>
+        <td>食盐、运动饮料、海产品</td>
+        <td>依出汗量调整，一般约1500–2300 mg/日</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- 第二个表格：每日营养摄入建议 & 助运动食物举例 -->
+  <table class="nutrition-intake-table">
+   <caption class="large-title">运动维生素与矿物质每日摄入建议 & 常见食物参考</caption>
+   <thead>
+    <tr style="background: #f0f0f0;">
+      <th style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">营养素</th>
+      <th style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">推荐摄入量</th>
+      <th style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">推荐食物举例（含大致含量）</th>
+    </tr>
+   </thead>
+   <tbody>
+    <tr style="background: #fcfcfc;">
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">维生素B1</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">1.1–1.2 mg</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">
+        糙米（约0.4mg/100g）<br>
+        猪肉（约0.8–1.0mg/100g）<br>
+        花生（约0.7mg/100g）
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">镁</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">310–420 mg</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">
+        杏仁（约270mg/100g）<br>
+        南瓜籽（约500mg/100g）<br>
+        菠菜（约80mg/100g）<br>
+        黑巧克力（约200mg/100g）
+      </td>
+    </tr>
+    <tr style="background: #fcfcfc;">
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">钙</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">800–1000 mg</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">
+        低脂牛奶（约120mg/100ml）<br>
+        豆腐（约130–150mg/100g）<br>
+        芝麻（约900mg/100g）<br>
+        绿叶菜如羽衣甘蓝
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">钾</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">2500–3500 mg</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">
+        香蕉（约400mg/根）<br>
+        土豆（约400–500mg/个中等）<br>
+        菠菜（约500mg/100g）<br>
+        牛油果（约500mg/个）
+      </td>
+    </tr>
+    <tr style="background: #fcfcfc;">
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">铁</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">女性18mg / 男性8mg</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">
+        牛肉（约2.8mg/100g）<br>
+        菠菜（约2.7mg/100g，非血红素铁）<br>
+        豆类、扁豆
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">锌</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">8–11 mg</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">
+        牡蛎（约70mg/100g）<br>
+        牛肉（约5–7mg/100g）<br>
+        南瓜籽、坚果
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">硒</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">55 μg</td>
+      <td style="border: 1px solid #ccc; padding: 0.4rem 0.8rem;">
+        巴西坚果（1颗约含95μg）<br>
+        鱼类、鸡蛋
+      </td>
+    </tr>
+   </tbody>
+  </table>
+
+  <!-- 运动营养要点备注 -->
+  <div class="notes" style="text-align: left;">
+    <strong>运动营养要点备注：</strong><br />
+    - 维生素B群（如B1、B2、B12）是能量代谢的关键，有助于提高耐力与减少疲劳；<br />
+    - 铁对氧气运输至关重要，缺铁会导致运动能力下降和乏力，尤其女性运动员需特别注意；<br />
+    - 镁有助于防止肌肉痉挛，支持神经与肌肉功能，常见于坚果与绿叶蔬菜；<br />
+    - 钙与钾维持骨骼与电解质平衡，是高强度训练后恢复的关键；<br />
+    - 锌与硒为重要的抗氧化矿物质，有助于运动后免疫保护与组织修复；<br />
+    - 肌酸虽非维生素/矿物质，但对短时高强度运动（如举重、短跑）有显著增益；<br />
+    - 运动期间大量出汗需适量补充电解质如钠、钾，避免脱水与抽筋；<br />
+    - 建议通过均衡膳食获取营养，高强度或专业运动员可考虑个性化补充方案。
+  </div>
+
+  <!-- 参考文献 -->
+  <div class="references">
+    <strong>参考文献</strong>
+    <ol>
+      <li>
+        Maughan RJ, Burke LM. Sports Nutrition: The Encyclopaedia of Diet and Nutrition for Athletes. 2012.
+      </li>
+      <li>
+        Thomas DT et al. Position of the Academy of Nutrition and Dietetics, Dietitians of Canada, and the American College of Sports Medicine. Nutrition and Athletic Performance. Journal of the Academy of Nutrition and Dietetics, 2016.
+      </li>
+      <li>
+        中国营养学会. 中国居民膳食指南（2022）. 人民卫生出版社.
+      </li>
+      <li>
+        Volpe SL. Minerals as Ergogenic Aids. Current Sports Medicine Reports, 2015.
+      </li>
+      <li>
+        Lukaski HC. Vitamin and mineral status: effects on physical performance. Nutrition, 2004.
+      </li>
+    </ol>
+  </div>
+</body>
+</html>
